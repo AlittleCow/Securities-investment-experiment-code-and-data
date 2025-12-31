@@ -1,0 +1,52 @@
+--- group1 Statistics ---
+Daily Mean Return: 0.000859
+Daily Volatility (Std): 0.013396
+Annualized Expected Return: 0.216497
+Annualized Volatility: 0.212648
+
+--- Log Return Statistics ---
+Mean (Log): 0.000769
+Variance (Log): 0.000179
+Skewness: -0.115566
+Kurtosis (Fisher): 4.449232
+Jarque-Bera Statistic: 802.233942
+Jarque-Bera p-value: 0.000000
+Is Normal (p>0.05)? No
+
+--- group1 Component Stocks Statistics ---
+Stock: 贵州茅台 (600519)
+  Mean (Log): -0.000188, Variance (Log): 0.000245
+  Mean (Simple): -0.000066, Variance (Simple): 0.000247
+  Skewness: 0.478576, Kurtosis: 5.105277
+  JB Stat: 1090.441245, p-value: 0.000000
+  Is Normal? No
+Stock: 宁德时代 (300750)
+  Mean (Log): 0.000076, Variance (Log): 0.000691
+  Mean (Simple): 0.000423, Variance (Simple): 0.000700
+  Skewness: 0.393974, Kurtosis: 5.000546
+  JB Stat: 1035.730615, p-value: 0.000000
+  Is Normal? No
+Stock: 工业富联 (601138)
+  Mean (Log): 0.001855, Variance (Log): 0.001076
+  Mean (Simple): 0.002398, Variance (Simple): 0.001100
+  Skewness: 0.472593, Kurtosis: 1.733003
+  JB Stat: 157.490753, p-value: 0.000000
+  Is Normal? No
+Stock: 招商银行 (600036)
+  Mean (Log): 0.000069, Variance (Log): 0.000278
+  Mean (Simple): 0.000208, Variance (Simple): 0.000279
+  Skewness: 0.137546, Kurtosis: 3.930320
+  JB Stat: 627.391765, p-value: 0.000000
+  Is Normal? No
+Stock: 紫金矿业 (601899)
+  Mean (Log): 0.001202, Variance (Log): 0.000491
+  Mean (Simple): 0.001449, Variance (Simple): 0.000493
+  Skewness: 0.076420, Kurtosis: 1.973102
+  JB Stat: 158.291469, p-value: 0.000000
+  Is Normal? No
+Stock: 中国石化 (600028)
+  Mean (Log): 0.000646, Variance (Log): 0.000195
+  Mean (Simple): 0.000744, Variance (Simple): 0.000196
+  Skewness: 0.050762, Kurtosis: 3.540672
+  JB Stat: 507.094446, p-value: 0.000000
+  Is Normal? No

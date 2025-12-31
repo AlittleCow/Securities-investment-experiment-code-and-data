@@ -1,0 +1,30 @@
+Stock: 601398 (工商银行)
+Window: 2 (2021-12-01 to 2023-11-30)
+==================================================
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             Excess_Ret   R-squared:                       0.509
+Model:                            OLS   Adj. R-squared:                  0.506
+Method:                 Least Squares   F-statistic:                     166.5
+Date:                Wed, 31 Dec 2025   Prob (F-statistic):           4.68e-74
+Time:                        14:39:00   Log-Likelihood:                 1771.6
+No. Observations:                 486   AIC:                            -3535.
+Df Residuals:                     482   BIC:                            -3518.
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept      0.0002      0.000      0.612      0.541      -0.000       0.001
+Mkt_RF         0.4206      0.031     13.574      0.000       0.360       0.481
+SMB           -0.2102      0.035     -6.037      0.000      -0.279      -0.142
+HML            0.7356      0.043     16.982      0.000       0.650       0.821
+==============================================================================
+Omnibus:                       69.731   Durbin-Watson:                   2.155
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              390.326
+Skew:                           0.451   Prob(JB):                     1.74e-85
+Kurtosis:                       7.297   Cond. No.                         165.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

@@ -1,0 +1,30 @@
+Stock: 300059 (东方财富)
+Window: 3 (2023-12-01 to 2025-12-01)
+==================================================
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             Excess_Ret   R-squared:                       0.589
+Model:                            OLS   Adj. R-squared:                  0.586
+Method:                 Least Squares   F-statistic:                     229.0
+Date:                Wed, 31 Dec 2025   Prob (F-statistic):           3.39e-92
+Time:                        14:39:00   Log-Likelihood:                 1206.1
+No. Observations:                 484   AIC:                            -2404.
+Df Residuals:                     480   BIC:                            -2387.
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept      0.0004      0.001      0.456      0.648      -0.001       0.002
+Mkt_RF         1.6992      0.093     18.338      0.000       1.517       1.881
+SMB           -0.3894      0.077     -5.026      0.000      -0.542      -0.237
+HML           -1.3355      0.147     -9.057      0.000      -1.625      -1.046
+==============================================================================
+Omnibus:                      141.293   Durbin-Watson:                   2.255
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             6271.489
+Skew:                           0.407   Prob(JB):                         0.00
+Kurtosis:                      20.616   Cond. No.                         170.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

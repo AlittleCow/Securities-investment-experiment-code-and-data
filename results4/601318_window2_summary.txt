@@ -1,0 +1,30 @@
+Stock: 601318 (中国平安)
+Window: 2 (2021-12-01 to 2023-11-30)
+==================================================
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             Excess_Ret   R-squared:                       0.608
+Model:                            OLS   Adj. R-squared:                  0.606
+Method:                 Least Squares   F-statistic:                     249.2
+Date:                Wed, 31 Dec 2025   Prob (F-statistic):           1.27e-97
+Time:                        14:39:00   Log-Likelihood:                 1504.8
+No. Observations:                 486   AIC:                            -3002.
+Df Residuals:                     482   BIC:                            -2985.
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept      0.0002      0.001      0.338      0.735      -0.001       0.001
+Mkt_RF         1.3592      0.054     25.339      0.000       1.254       1.465
+SMB           -0.5200      0.060     -8.625      0.000      -0.639      -0.402
+HML            0.7229      0.075      9.640      0.000       0.576       0.870
+==============================================================================
+Omnibus:                      163.418   Durbin-Watson:                   1.832
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             1281.149
+Skew:                           1.235   Prob(JB):                    6.34e-279
+Kurtosis:                      10.561   Cond. No.                         165.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

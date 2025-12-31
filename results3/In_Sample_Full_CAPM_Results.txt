@@ -1,0 +1,32 @@
+--- CAPM Regression Results: In_Sample_Full ---
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.480
+Model:                            OLS   Adj. R-squared:                  0.479
+Method:                 Least Squares   F-statistic:                     892.3
+Date:                Wed, 31 Dec 2025   Prob (F-statistic):          1.80e-139
+Time:                        14:11:33   Log-Likelihood:                 3475.9
+No. Observations:                 970   AIC:                            -6948.
+Df Residuals:                     968   BIC:                            -6938.
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0010      0.000      4.495      0.000       0.001       0.001
+x1             0.6017      0.020     29.871      0.000       0.562       0.641
+==============================================================================
+Omnibus:                       22.266   Durbin-Watson:                   2.052
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               44.949
+Skew:                          -0.052   Prob(JB):                     1.74e-10
+Kurtosis:                       4.050   Cond. No.                         93.2
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+Hypothesis Test: Alpha = 0
+Alpha: 0.000971
+t-statistic: 4.494674
+p-value: 0.000008
+Result: Significant (Reject H0: Alpha=0)

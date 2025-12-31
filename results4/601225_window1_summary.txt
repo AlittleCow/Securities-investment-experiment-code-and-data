@@ -1,0 +1,30 @@
+Stock: 601225 (陕西煤业)
+Window: 1 (2021-12-01 to 2025-12-01)
+==================================================
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             Excess_Ret   R-squared:                       0.279
+Model:                            OLS   Adj. R-squared:                  0.277
+Method:                 Least Squares   F-statistic:                     124.5
+Date:                Wed, 31 Dec 2025   Prob (F-statistic):           3.47e-68
+Time:                        14:39:00   Log-Likelihood:                 2549.2
+No. Observations:                 970   AIC:                            -5090.
+Df Residuals:                     966   BIC:                            -5071.
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept      0.0006      0.001      1.074      0.283      -0.001       0.002
+Mkt_RF         0.9485      0.058     16.325      0.000       0.834       1.063
+SMB           -0.2151      0.054     -3.981      0.000      -0.321      -0.109
+HML            1.1699      0.087     13.393      0.000       0.998       1.341
+==============================================================================
+Omnibus:                       51.088   Durbin-Watson:                   2.029
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              132.095
+Skew:                           0.249   Prob(JB):                     2.07e-29
+Kurtosis:                       4.738   Cond. No.                         165.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

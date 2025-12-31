@@ -1,0 +1,30 @@
+Stock: 600519 (贵州茅台)
+Window: 2 (2021-12-01 to 2023-11-30)
+==================================================
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             Excess_Ret   R-squared:                       0.525
+Model:                            OLS   Adj. R-squared:                  0.522
+Method:                 Least Squares   F-statistic:                     177.7
+Date:                Wed, 31 Dec 2025   Prob (F-statistic):           1.42e-77
+Time:                        14:39:00   Log-Likelihood:                 1480.2
+No. Observations:                 486   AIC:                            -2952.
+Df Residuals:                     482   BIC:                            -2936.
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept      0.0010      0.001      1.952      0.051   -6.59e-06       0.002
+Mkt_RF         0.8546      0.056     15.145      0.000       0.744       0.966
+SMB           -0.8660      0.063    -13.652      0.000      -0.991      -0.741
+HML           -0.7605      0.079     -9.641      0.000      -0.916      -0.606
+==============================================================================
+Omnibus:                       36.553   Durbin-Watson:                   2.029
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              137.447
+Skew:                           0.176   Prob(JB):                     1.42e-30
+Kurtosis:                       5.581   Cond. No.                         165.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

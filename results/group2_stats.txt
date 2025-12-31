@@ -1,0 +1,52 @@
+--- group2 Statistics ---
+Daily Mean Return: 0.000428
+Daily Volatility (Std): 0.018296
+Annualized Expected Return: 0.107763
+Annualized Volatility: 0.290439
+
+--- Log Return Statistics ---
+Mean (Log): 0.000262
+Variance (Log): 0.000329
+Skewness: 0.917833
+Kurtosis (Fisher): 6.085099
+Jarque-Bera Statistic: 1632.756480
+Jarque-Bera p-value: 0.000000
+Is Normal (p>0.05)? No
+
+--- group2 Component Stocks Statistics ---
+Stock: 招商证券 (600999)
+  Mean (Log): 0.000070, Variance (Log): 0.000231
+  Mean (Simple): 0.000186, Variance (Simple): 0.000232
+  Skewness: 0.459177, Kurtosis: 8.486064
+  JB Stat: 2944.623211, p-value: 0.000000
+  Is Normal? No
+Stock: 东方财富 (300059)
+  Mean (Log): -0.000029, Variance (Log): 0.000766
+  Mean (Simple): 0.000357, Variance (Simple): 0.000792
+  Skewness: 0.964471, Kurtosis: 11.932310
+  JB Stat: 5904.908898, p-value: 0.000000
+  Is Normal? No
+Stock: 华泰证券 (601688)
+  Mean (Log): 0.000435, Variance (Log): 0.000320
+  Mean (Simple): 0.000596, Variance (Simple): 0.000323
+  Skewness: 0.427889, Kurtosis: 5.295255
+  JB Stat: 1162.871738, p-value: 0.000000
+  Is Normal? No
+Stock: 中信建投 (601066)
+  Mean (Log): -0.000060, Variance (Log): 0.000379
+  Mean (Simple): 0.000131, Variance (Simple): 0.000386
+  Skewness: 0.846736, Kurtosis: 5.508332
+  JB Stat: 1342.219871, p-value: 0.000000
+  Is Normal? No
+Stock: 中国银河 (601881)
+  Mean (Log): 0.000542, Variance (Log): 0.000523
+  Mean (Simple): 0.000804, Variance (Simple): 0.000532
+  Skewness: 0.620432, Kurtosis: 4.648113
+  JB Stat: 935.431614, p-value: 0.000000
+  Is Normal? No
+Stock: 光大证券 (601788)
+  Mean (Log): 0.000258, Variance (Log): 0.000465
+  Mean (Simple): 0.000492, Variance (Simple): 0.000474
+  Skewness: 0.791314, Kurtosis: 5.522956
+  JB Stat: 1334.063517, p-value: 0.000000
+  Is Normal? No
